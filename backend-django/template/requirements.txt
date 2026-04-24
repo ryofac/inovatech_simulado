@@ -1,0 +1,6 @@
+Django
+django-cors-headers
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-filter
